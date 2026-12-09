@@ -2,7 +2,7 @@
 class Duckctl < Formula
   desc "Talk to a Microduck robot from a laptop over Bluetooth LE"
   homepage "https://github.com/pollen-robotics/microduck"
-  version "0.24.1"
+  version "0.24.2"
   license "Apache-2.0"
 
   # PyPI gets each stable `daemon-vX.Y.Z` release, so the latest release names the version.
@@ -17,27 +17,27 @@ class Duckctl < Formula
   # The binary CI builds for each release, taken out of the PyPI wheel it ships in.
   on_macos do
     on_arm do
-      url "https://files.pythonhosted.org/packages/3f/77/031f68a6cd46027fbb5559401f4d26ba312f42d74b22c5c958a5b45626e7/duckctl-0.24.1-py3-none-macosx_11_0_arm64.whl",
+      url "https://files.pythonhosted.org/packages/db/2f/3b0eca668e4ebb84185dffb04679f56e4c0103046b82674a322b27d92e6d/duckctl-0.24.2-py3-none-macosx_11_0_arm64.whl",
           using: :nounzip
-      sha256 "e7c79954823519c350642f55ccce82f231117bcf355d4814ca97442096b310fb"
+      sha256 "679c6dbe78ee5478b954fce1cb4678f922fa1d8306aaa035263f16d6751bbcf7"
     end
     on_intel do
-      url "https://files.pythonhosted.org/packages/8e/33/a294b7cebe3d6d9bdd2f2fae1bfb0c62d9ac1511329f267b74cb6885d849/duckctl-0.24.1-py3-none-macosx_10_12_x86_64.whl",
+      url "https://files.pythonhosted.org/packages/63/80/d4e6365a9f6a40b9f378fb15a7d895e0917ef2a9c7f0473334502871cb4e/duckctl-0.24.2-py3-none-macosx_10_12_x86_64.whl",
           using: :nounzip
-      sha256 "b9efa29e7a1debc21084e9d7514bd36f1ea6c03c12371f7bf1b93ecd31cd5723"
+      sha256 "6ded14215cff544a5f1df4f315574e616e49193519310664b3b10985f67464f4"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://files.pythonhosted.org/packages/20/b3/d080c110a42473734bc813a131b9b9abdd395117559be57763b8523d4f63/duckctl-0.24.1-py3-none-manylinux_2_28_aarch64.whl",
+      url "https://files.pythonhosted.org/packages/1b/a9/80f75921015fb32f3a85843c48502335fd8a51a3f308a55552cadb642938/duckctl-0.24.2-py3-none-manylinux_2_28_aarch64.whl",
           using: :nounzip
-      sha256 "f54c535de11efc23d8ea7bd2693e7ab1478414f8916acd61c68144852696b94d"
+      sha256 "2d7363e21ea8917ae144c1baf90648874e122f673acc0fa368d95f3ce4293fea"
     end
     on_intel do
-      url "https://files.pythonhosted.org/packages/bf/18/423b1be172b3354119a453f9b001b8d8e1fe58dbfaf0458263f5a2de6bcf/duckctl-0.24.1-py3-none-manylinux_2_28_x86_64.whl",
+      url "https://files.pythonhosted.org/packages/17/b7/5bd041cc9f76e429236ca73049a336976af8dc9496a64467892e6d72a3aa/duckctl-0.24.2-py3-none-manylinux_2_28_x86_64.whl",
           using: :nounzip
-      sha256 "87ccfe4aca568809dd9e8ed1e80f81bc1fbe923917364aecb53056446bdfa07f"
+      sha256 "f0df74a8b89ff6ba7593ff42da52a5024817c5fd148e0ce1056b8d4016aadfc8"
     end
   end
 
